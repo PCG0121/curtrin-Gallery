@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curitran Gallery | Premium Curtains & Blinds</title>
+    <meta name="description" content="Modern curtains, blinds, and interior window solutions in Kurunegala, Sri Lanka. Book a free measurement with Curitran Gallery.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Preload Hero Images for fast loading -->
+    <link rel="preload" as="image" href="images/hero background home-1.png">
+    <link rel="preload" as="image" href="images/hero background home 2.png">
+
+    <!-- Scroll & Animation Libraries -->
+    <script src="https://unpkg.com/lenis@1.1.2/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <nav class="nav-shell" aria-label="Primary navigation">
+            <a href="index.html" class="brand" aria-label="Curitran Gallery home">
+                <img class="brand-logo" src="images/logo.png" alt="Curtain Gallery logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="nav-panel" id="navPanel">
+                <a href="index.html" class="active">Home</a>
+                <a href="collections.html">Collections</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <a class="nav-action" href="https://wa.me/94700000000" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-slider" aria-hidden="true">
+                <div class="hero-slide active">
+                    <img src="images/hero background home-1.png" alt="Luxury home curtains">
+                </div>
+                <div class="hero-slide">
+                    <img src="images/hero background home 2.png" alt="Modern home curtains">
+                </div>
+                <div class="hero-slide">
+                    <img src="images/hero background office-3.png" alt="Professional office blinds">
+                </div>
+                <div class="hero-slide">
+                    <img src="images/hero background office 4.png" alt="Commercial office blinds">
+                </div>
+            </div>
+            
+            <div class="hero-overlay-gradient"></div>
+
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="eyebrow">PREMIUM CURTAINS</span>
+                    <h1 class="reveal-text">Elevate Your <span class="change-word">Space</span><br>With Elegance</h1>
+                    <p class="hero-copy reveal-text-sub">Discover our exclusive range of luxury curtains<br>crafted for timeless beauty and comfort.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-gold-solid" href="collections.html">
+                            EXPLORE COLLECTION
+                            <i class="fa-solid fa-angle-right"></i>
+                        </a>
+                        <a class="btn btn-outline-white" href="contact.html">
+                            BOOK CONSULTATION
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-pagination">
+                    <span class="page-dot active" data-index="0">01</span>
+                    <span class="page-line"></span>
+                    <span class="page-dot" data-index="1">02</span>
+                    <span class="page-line"></span>
+                    <span class="page-dot" data-index="2">03</span>
+                    <span class="page-line"></span>
+                    <span class="page-dot" data-index="3">04</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits section-pad" aria-label="Key benefits" style="padding: 40px 0;">
+            <div class="container benefits-grid">
+                <article class="benefit">
+                    <i class="fa-regular fa-gem" aria-hidden="true"></i>
+                    <h3>PREMIUM QUALITY</h3>
+                    <p>Finest materials crafted to perfection</p>
+                </article>
+                <article class="benefit">
+                    <i class="fa-solid fa-ruler-combined" aria-hidden="true"></i>
+                    <h3>CUSTOM MADE</h3>
+                    <p>Tailored curtains for your unique space</p>
+                </article>
+                <article class="benefit">
+                    <i class="fa-solid fa-award" aria-hidden="true"></i>
+                    <h3>EXPERT DESIGNERS</h3>
+                    <p>Professional advice for your look</p>
+                </article>
+                <article class="benefit">
+                    <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+                    <h3>NATIONWIDE DELIVERY</h3>
+                    <p>Fast & reliable delivery country-wide</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Modern Styles Section with Side Scroll -->
+        <section class="collections section-pad" id="collections">
+            <div class="container">
+                <div class="section-heading collection-heading">
+                    <div class="heading-left">
+                        <span class="eyebrow">OUR COLLECTION</span>
+                        <h2>Explore Our Curtain Styles</h2>
+                    </div>
+                    <div class="heading-right">
+                        <a href="collections.html" class="view-all-link">VIEW ALL COLLECTION <i class="fa-solid fa-angle-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- This sub-section will have the side scroll effect -->
+            <div class="horizontal-styles-container" id="stylesSliderContainer">
+                <div class="horizontal-styles-wrapper">
+                    <article class="style-card">
+                        <img src="images/hero background home-1.png" alt="Sheer Curtains">
+                        <div class="style-content">
+                            <span class="style-tag">LIGHT & AIRY</span>
+                            <h3>Sheer Curtains</h3>
+                            <p>Soft diffused light for a dreamlike atmosphere.</p>
+                            <a href="collections.html?category=Sheer%20Curtains" class="style-btn">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="style-card">
+                        <img src="images/collection-bedroom.jpg" alt="Blackout Curtains">
+                        <div class="style-content">
+                            <span class="style-tag">PRIVACY</span>
+                            <h3>Blackout</h3>
+                            <p>Total darkness for perfect rest.</p>
+                            <a href="collections.html?category=Blackout%20Curtains" class="style-btn">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="style-card">
+                        <img src="images/collection-motorized.jpg" alt="Motorized Curtains">
+                        <div class="style-content">
+                            <span class="style-tag">SMART HOME</span>
+                            <h3>Motorized</h3>
+                            <p>Luxury at the touch of a button.</p>
+                            <a href="collections.html?category=Motorized%20Tracks" class="style-btn">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="style-card">
+                        <img src="images/collection-living-room.jpg" alt="Linen Curtains">
+                        <div class="style-content">
+                            <span class="style-tag">NATURAL</span>
+                            <h3>Linen Collection</h3>
+                            <p>Timeless texture and organic elegance.</p>
+                            <a href="collections.html?category=Linen%20Curtains" class="style-btn">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="style-card">
+                        <img src="images/hero-luxury-curtains.png" alt="Velvet Curtains">
+                        <div class="style-content">
+                            <span class="style-tag">LUXURY</span>
+                            <h3>Velvet Drapes</h3>
+                            <p>Rich textures and deep, sophisticated tones.</p>
+                            <a href="collections.html?category=Velvet%20Curtains" class="style-btn">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose-us" id="about">
+            <div class="why-content">
+                <span class="eyebrow">WHY CHOOSE</span>
+                <h2>Curtain Gallery?</h2>
+                <p>We combine craftsmanship, quality, and elegance to bring your dream space to life.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-regular fa-circle-check"></i> High Quality Fabrics</li>
+                    <li><i class="fa-regular fa-circle-check"></i> Unique & Modern Designs</li>
+                    <li><i class="fa-regular fa-circle-check"></i> Affordable Luxury</li>
+                    <li><i class="fa-regular fa-circle-check"></i> Dedicated Support</li>
+                </ul>
+            </div>
+            <div class="why-image">
+                <img src="images/hero-luxury-curtains.png" alt="Luxury curtain fabrics">
+            </div>
+        </section>
+
+        <section class="stats-section section-pad">
+            <div class="container">
+                <div class="section-heading" style="text-align: center; margin-bottom: 60px; display: block; border-bottom: 0;">
+                    <p class="section-kicker" style="color: #c5a367; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.8rem; font-weight: 700; margin-bottom: 10px;">WHY CHOOSE US</p>
+                    <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 20px;">Experience the Curtain Gallery Difference</h2>
+                    <div style="width: 60px; height: 2px; background: #c5a367; margin: 0 auto;"></div>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <i class="fa-regular fa-sun"></i>
+                        <div>
+                            <h3>10+</h3>
+                            <span>YEARS OF EXPERIENCE</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-regular fa-user"></i>
+                        <div>
+                            <h3>5000+</h3>
+                            <span>HAPPY CUSTOMERS</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-house"></i>
+                        <div>
+                            <h3>1000+</h3>
+                            <span>PREMIUM DESIGNS</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-medal"></i>
+                        <div>
+                            <h3>100%</h3>
+                            <span>QUALITY ASSURANCE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process section-pad" id="process">
+            <div class="container">
+                <div class="section-heading" style="text-align: center; margin-bottom: 50px;">
+                    <p class="section-kicker">Process</p>
+                    <h2>Simple steps, polished result.</h2>
+                </div>
+                <div class="process-grid">
+                    <article class="process-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>Tell us your space</h3>
+                            <p>Share room type, style, and location through WhatsApp.</p>
+                        </div>
+                    </article>
+                    <article class="process-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>Measure and select</h3>
+                            <p>We visit, measure, and help choose fabrics.</p>
+                        </div>
+                    </article>
+                    <article class="process-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>Install and finish</h3>
+                            <p>Your curtains are tailored, fitted, and checked.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery section-pad" id="gallery">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Gallery</p>
+                    <h2>Interior inspiration for your next upgrade.</h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-wide">
+                        <img src="images/hero background home 2.png" alt="Living Room">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/collection-bedroom.jpg" alt="Bedroom">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/hero background office 4.png" alt="Office">
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="gallery.html" class="btn btn-gold-solid">VIEW FULL GALLERY</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote section-pad" id="quote">
+            <div class="container quote-grid">
+                <div>
+                    <p class="section-kicker">Free consultation</p>
+                    <h2>Ready to style your windows?</h2>
+                    <p>Send your details and we will contact you to arrange measurement, fabric selection, or a showroom visit.</p>
+                    <div class="contact-strip" style="margin-top: 30px; display: flex; gap: 30px;">
+                        <a href="tel:+94771234567"><i class="fa-solid fa-phone"></i> +94 77 123 4567</a>
+                        <a href="https://wa.me/94700000000" target="_blank" rel="noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                    </div>
+                </div>
+
+                <form class="quote-form" id="quoteForm">
+                    <div style="display: grid; gap: 20px;">
+                        <input name="name" type="text" placeholder="Your name" required style="width: 100%; padding: 12px; border: 1px solid var(--line); background: var(--paper);">
+                        <input name="phone" type="tel" placeholder="Phone Number" required style="width: 100%; padding: 12px; border: 1px solid var(--line); background: var(--paper);">
+                        <select name="service" style="width: 100%; padding: 12px; border: 1px solid var(--line); background: var(--paper);">
+                            <option>Home curtains</option>
+                            <option>Office blinds</option>
+                            <option>Motorized curtains</option>
+                        </select>
+                        <textarea name="message" rows="4" placeholder="How can we help?" style="width: 100%; padding: 12px; border: 1px solid var(--line); background: var(--paper);"></textarea>
+                        <button class="btn btn-gold-solid" type="submit">SEND VIA WHATSAPP</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid" style="display: grid; gap: 40px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div>
+                <a href="index.html" class="brand footer-brand">
+                    <img class="brand-logo" src="images/logo.png" alt="Curtain Gallery logo">
+                </a>
+                <p style="font-size: 0.85rem; margin-top: 20px;">Premium quality curtains that bring elegance and beauty into your space.</p>
+            </div>
+            <div>
+                <h3 style="font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">QUICK LINKS</h3>
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collection</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h3 style="font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">CONTACT US</h3>
+                <p style="font-size: 0.85rem; margin-top: 10px;">+94 77 123 4567</p>
+                <p style="font-size: 0.85rem;">info@curtaingallery.lk</p>
+                <p style="font-size: 0.85rem;">123, Colombo Road, Kurunegala</p>
+            </div>
+        </div>
+        <div class="container" style="border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; text-align: center;">
+            <p class="copyright" style="font-size: 0.75rem;">&copy; 2026 Curtain Gallery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/94700000000" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

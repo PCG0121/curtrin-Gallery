@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection | Curtain Gallery</title>
+    <meta name="description" content="Explore our wide range of premium curtains designed to elevate your space with style and comfort.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <nav class="nav-shell" aria-label="Primary navigation">
+            <a href="index.html" class="brand" aria-label="Curitran Gallery home">
+                <img class="brand-logo" src="images/logo.png" alt="Curtain Gallery logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="nav-panel" id="navPanel">
+                <a href="index.html">Home</a>
+                <a href="collections.html" class="active">Collections</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <a class="nav-action" href="https://wa.me/94700000000" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="subpage-hero">
+            <div class="subpage-hero-bg">
+                <img src="images/hero background home 2.png" alt="Premium curtains background">
+            </div>
+            <div class="container subpage-hero-content">
+                <h1 style="font-family: 'Playfair Display', serif; color: white;">Our Collection</h1>
+                <p class="hero-copy">Explore our wide range of premium curtains designed to elevate your space with style and comfort.</p>
+                
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <a href="collections.html">Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections Main Section -->
+        <section class="collections-section" style="padding: 40px 0 80px;">
+            <div class="container">
+                <div class="collections-layout">
+                    <!-- Sidebar -->
+                    <aside class="sidebar-filters">
+                        <div class="filter-group">
+                            <div class="filter-title">
+                                CATEGORIES
+                                <i class="fa-solid fa-minus"></i>
+                            </div>
+                            <ul class="filter-list">
+                                <li class="active">All Curtains <span class="filter-count">48</span></li>
+                                <li>Sheer Curtains <span class="filter-count">12</span></li>
+                                <li>Blackout Curtains <span class="filter-count">10</span></li>
+                                <li>Linen Curtains <span class="filter-count">8</span></li>
+                                <li>Velvet Curtains <span class="filter-count">7</span></li>
+                                <li>Patterned Curtains <span class="filter-count">11</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="filter-group">
+                            <div class="filter-title">
+                                COLOR
+                                <i class="fa-solid fa-minus"></i>
+                            </div>
+                            <div class="color-swatches">
+                                <div class="color-option"><span class="swatch-circle" style="background: white;"></span> White</div>
+                                <div class="color-option"><span class="swatch-circle" style="background: #e3d5c1;"></span> Beige</div>
+                                <div class="color-option"><span class="swatch-circle" style="background: #8e8e8e;"></span> Grey</div>
+                                <div class="color-option"><span class="swatch-circle" style="background: #4a5d4e;"></span> Green</div>
+                                <div class="color-option"><span class="swatch-circle" style="background: #7a92a5;"></span> Blue</div>
+                                <div class="color-option"><span class="swatch-circle" style="background: #4b3621;"></span> Brown</div>
+                                <div class="color-option"><span class="swatch-circle" style="background: #fff8e7;"></span> Cream</div>
+                                <div class="color-option"><span class="swatch-circle" style="background: black;"></span> Black</div>
+                                <div style="font-size: 0.8rem; color: #999; margin-top: 5px; cursor: pointer;">View More <i class="fa-solid fa-chevron-down" style="font-size: 0.6rem;"></i></div>
+                            </div>
+                        </div>
+
+                        <div class="filter-group">
+                            <div class="filter-title">
+                                MATERIAL
+                                <i class="fa-solid fa-minus"></i>
+                            </div>
+                            <div class="checkbox-list">
+                                <label class="checkbox-item"><input type="checkbox"> Linen</label>
+                                <label class="checkbox-item"><input type="checkbox"> Cotton</label>
+                                <label class="checkbox-item"><input type="checkbox"> Velvet</label>
+                                <label class="checkbox-item"><input type="checkbox"> Polyester</label>
+                                <label class="checkbox-item"><input type="checkbox"> Silk Blend</label>
+                            </div>
+                        </div>
+
+                        <button class="btn-reset">
+                            RESET FILTERS
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                        </button>
+                    </aside>
+
+                    <!-- Main Grid -->
+                    <div class="collection-main">
+                        <div class="collection-toolbar">
+                            <div class="results-count">Showing 1–12 of 48 results</div>
+                            <div class="sort-dropdown">
+                                <select>
+                                    <option>Sort by: Featured</option>
+                                    <option>Newest Arrivals</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div id="productGrid" class="product-grid">
+                            <!-- Products will be rendered here by products.js -->
+                        </div>
+
+                        <!-- Pagination -->
+                        <div class="pagination">
+                            <div class="page-arrow"><i class="fa-solid fa-chevron-left"></i></div>
+                            <div class="page-num active">1</div>
+                            <div class="page-num">2</div>
+                            <div class="page-num">3</div>
+                            <div class="page-num">4</div>
+                            <div class="page-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Bar -->
+        <section class="features-bar">
+            <div class="container features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-crown"></i></div>
+                    <div class="feature-text">
+                        <h4>PREMIUM QUALITY</h4>
+                        <p>Finest materials crafted to perfection</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-scissors"></i></div>
+                    <div class="feature-text">
+                        <h4>CUSTOM MADE</h4>
+                        <p>Tailored curtains for your unique space</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-medal"></i></div>
+                    <div class="feature-text">
+                        <h4>EXPERT DESIGNERS</h4>
+                        <p>Professional advice for your perfect look</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <div class="feature-text">
+                        <h4>NATIONWIDE DELIVERY</h4>
+                        <p>Fast & reliable delivery across the country</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid" style="display: grid; gap: 40px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div>
+                <a href="index.html" class="brand footer-brand">
+                    <img class="brand-logo" src="images/logo.png" alt="Curtain Gallery logo">
+                </a>
+                <p style="font-size: 0.85rem; margin-top: 20px;">Premium quality curtains that bring elegance and beauty into your space.</p>
+            </div>
+            <div>
+                <h3 style="font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">QUICK LINKS</h3>
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collection</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h3 style="font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">CONTACT US</h3>
+                <p style="font-size: 0.85rem; margin-top: 10px;">+94 77 123 4567</p>
+                <p style="font-size: 0.85rem;">info@curtaingallery.lk</p>
+                <p style="font-size: 0.85rem;">123, Colombo Road, Kurunegala</p>
+            </div>
+        </div>
+        <div class="container" style="border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; text-align: center;">
+            <p class="copyright" style="font-size: 0.75rem;">&copy; 2026 Curtain Gallery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/94700000000" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

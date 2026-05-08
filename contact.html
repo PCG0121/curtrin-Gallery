@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Curtain Gallery</title>
+    <meta name="description" content="Get in touch with Curtain Gallery for premium curtain solutions. Visit our showroom in Kurunegala.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <nav class="nav-shell" aria-label="Primary navigation">
+            <a href="index.html" class="brand" aria-label="Curitran Gallery home">
+                <img class="brand-logo" src="images/logo.png" alt="Curtain Gallery logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="nav-panel" id="navPanel">
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collections</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+
+            <a class="nav-action" href="https://wa.me/94700000000" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="subpage-hero">
+            <div class="subpage-hero-bg">
+                <img src="images/hero background home-1.png" alt="Contact background">
+            </div>
+            <div class="container subpage-hero-content">
+                <p class="section-kicker" style="color: #c5a367; margin-bottom: 10px;">CONTACT US</p>
+                <h1 style="font-family: 'Playfair Display', serif; color: white;">Let's Create Something<br>Beautiful Together.</h1>
+                <p class="hero-copy">Have a project in mind or need expert advice? Get in touch with us today and let's start styling your home.</p>
+            </div>
+        </section>
+
+        <!-- Contact Main Section -->
+        <section class="contact-main">
+            <div class="container">
+                <div class="contact-container">
+                    <!-- Contact Info Column -->
+                    <div class="contact-info-column reveal">
+                        <p class="section-kicker" style="color: #c5a367;">GET IN TOUCH</p>
+                        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 20px;">Contact Information</h2>
+                        
+                        <!-- Phone -->
+                        <div class="contact-info-block">
+                            <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-info-text">
+                                <h4>Phone Number</h4>
+                                <a href="tel:+94771234567">+94 77 123 4567</a><br>
+                                <a href="tel:+94371234567">+94 37 123 4567</a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="contact-info-block">
+                            <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-info-text">
+                                <h4>Email Address</h4>
+                                <a href="mailto:info@curtaingallery.lk">info@curtaingallery.lk</a>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="contact-info-block">
+                            <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-info-text">
+                                <h4>Our Showroom</h4>
+                                <p>123, Colombo Road,<br>Kurunegala, Sri Lanka</p>
+                            </div>
+                        </div>
+
+                        <!-- Opening Hours -->
+                        <div class="contact-info-block">
+                            <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="contact-info-text">
+                                <h4>Opening Hours</h4>
+                                <p>Mon - Sat: 9:00 AM - 6:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Column -->
+                    <div class="contact-form-column reveal">
+                        <h2>Send us a Message</h2>
+                        <p>Fill out the form below and our team will get back to you within 24 hours.</p>
+                        
+                        <form id="quoteForm">
+                            <div class="contact-form-grid">
+                                <div class="form-group">
+                                    <label>First Name</label>
+                                    <input type="text" name="firstName" placeholder="Your first name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Last Name</label>
+                                    <input type="text" name="lastName" placeholder="Your last name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" name="phone" placeholder="+94 7X XXX XXXX" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Service Type</label>
+                                    <select name="service">
+                                        <option>Home Curtains</option>
+                                        <option>Office Blinds</option>
+                                        <option>Motorized Tracks</option>
+                                        <option>Free Measurement</option>
+                                    </select>
+                                </div>
+                                <div class="form-group full">
+                                    <label>Message</label>
+                                    <textarea name="message" rows="5" placeholder="How can we help you?"></textarea>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-gold-solid" style="width: 100%; padding: 15px; margin-top: 10px;">
+                                SEND MESSAGE
+                                <i class="fa-solid fa-paper-plane" style="margin-left: 10px;"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <iframe title="Kurunegala map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63286.066465437!2d80.32832049999999!3d7.48391745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae3390cc5287595%3A0x6335122f0f4a7c0d!2sKurunegala!5e0!3m2!1sen!2slk!4v1715070000000!5m2!1sen!2slk" loading="lazy" allowfullscreen></iframe>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid" style="display: grid; gap: 40px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div>
+                <a href="index.html" class="brand footer-brand">
+                    <img class="brand-logo" src="images/logo.png" alt="Curtain Gallery logo">
+                </a>
+                <p style="font-size: 0.85rem; margin-top: 20px;">Premium quality curtains that bring elegance and beauty into your space.</p>
+            </div>
+            <div>
+                <h3 style="font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">QUICK LINKS</h3>
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collection</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h3 style="font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">CONTACT US</h3>
+                <p style="font-size: 0.85rem; margin-top: 10px;">+94 77 123 4567</p>
+                <p style="font-size: 0.85rem;">info@curtaingallery.lk</p>
+                <p style="font-size: 0.85rem;">123, Colombo Road, Kurunegala</p>
+            </div>
+        </div>
+        <div class="container" style="border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; text-align: center;">
+            <p class="copyright" style="font-size: 0.75rem;">&copy; 2026 Curtain Gallery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/94700000000" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

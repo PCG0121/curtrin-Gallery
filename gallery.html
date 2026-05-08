@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inspiration Gallery | Curtain Gallery</title>
+    <meta name="description" content="Explore our gallery of beautifully designed spaces featuring our premium curtains.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <nav class="nav-shell" aria-label="Primary navigation">
+            <a href="index.html" class="brand" aria-label="Curitran Gallery home">
+                <img class="brand-logo" src="images/logo.png" alt="Curtain Gallery logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="nav-panel" id="navPanel">
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collections</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <a class="nav-action" href="https://wa.me/94700000000" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="subpage-hero">
+            <div class="subpage-hero-bg">
+                <img src="images/hero-living-room.jpg" alt="Inspiration gallery background">
+            </div>
+            <div class="container subpage-hero-content">
+                <p class="section-kicker" style="color: #c5a367; margin-bottom: 10px;">GALLERY</p>
+                <h1 style="font-family: 'Playfair Display', serif; color: white;">Inspiration for<br>Every Space</h1>
+                <p class="hero-copy">Explore our gallery of beautifully designed spaces featuring our premium curtains.</p>
+                
+                <div class="hero-actions" style="margin-left: 0; justify-content: flex-start;">
+                    <a href="collections.html" class="btn btn-gold-solid" style="padding: 12px 30px; font-size: 0.8rem;">
+                        EXPLORE COLLECTION
+                        <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem; margin-left: 10px;"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-main-section" style="padding: 60px 0 100px;">
+            <div class="container">
+                <!-- Filter Bar -->
+                <div class="gallery-filters">
+                    <div class="gallery-filter-item active">All Rooms</div>
+                    <div class="gallery-filter-item">Living Room</div>
+                    <div class="gallery-filter-item">Bedroom</div>
+                    <div class="gallery-filter-item">Dining Room</div>
+                    <div class="gallery-filter-item">Office</div>
+                    <div class="gallery-filter-item">Hotel & Hospitality</div>
+                    <div class="gallery-filter-item">Luxury Villas</div>
+                    <div style="margin-left: auto; display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); padding: 8px 15px; border-radius: 4px; color: var(--muted); cursor: pointer; font-size: 0.85rem;">
+                        <i class="fa-solid fa-sliders"></i>
+                        Filter
+                        <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem;"></i>
+                    </div>
+                </div>
+
+                <!-- Masonry Grid -->
+                <div id="galleryGrid" class="gallery-masonry">
+                    <!-- Dynamic content from gallery.js -->
+                </div>
+
+                <!-- Load More -->
+                <div class="load-more-container">
+                    <button class="btn-load-more">
+                        LOAD MORE IMAGES
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </button>
+                </div>
+
+                <!-- Stats Bar -->
+                <div class="gallery-stats">
+                    <div class="gallery-stat-item">
+                        <div class="gallery-stat-icon"><i class="fa-regular fa-image"></i></div>
+                        <div class="gallery-stat-info">
+                            <h3>500+</h3>
+                            <p>Beautiful Spaces</p>
+                        </div>
+                    </div>
+                    <div class="gallery-stat-item">
+                        <div class="gallery-stat-icon"><i class="fa-regular fa-gem"></i></div>
+                        <div class="gallery-stat-info">
+                            <h3>1000+</h3>
+                            <p>Design Possibilities</p>
+                        </div>
+                    </div>
+                    <div class="gallery-stat-item">
+                        <div class="gallery-stat-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                        <div class="gallery-stat-info">
+                            <h3>10+</h3>
+                            <p>Years of Experience</p>
+                        </div>
+                    </div>
+                    <div class="gallery-stat-item">
+                        <div class="gallery-stat-icon"><i class="fa-solid fa-users"></i></div>
+                        <div class="gallery-stat-info">
+                            <h3>5000+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid" style="display: grid; gap: 40px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div>
+                <a href="index.html" class="brand footer-brand">
+                    <img class="brand-logo" src="images/logo.png" alt="Curtain Gallery logo">
+                </a>
+                <p style="font-size: 0.85rem; margin-top: 20px;">Premium quality curtains that bring elegance and beauty into your space.</p>
+            </div>
+            <div>
+                <h3 style="font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">QUICK LINKS</h3>
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collection</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h3 style="font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">CONTACT US</h3>
+                <p style="font-size: 0.85rem; margin-top: 10px;">+94 77 123 4567</p>
+                <p style="font-size: 0.85rem;">info@curtaingallery.lk</p>
+                <p style="font-size: 0.85rem;">123, Colombo Road, Kurunegala</p>
+            </div>
+        </div>
+        <div class="container" style="border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; text-align: center;">
+            <p class="copyright" style="font-size: 0.75rem;">&copy; 2026 Curtain Gallery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/94700000000" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="gallery.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
